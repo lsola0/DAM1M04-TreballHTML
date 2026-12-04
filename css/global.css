@@ -37,3 +37,27 @@ body {
     text-align: center;
 }
 
+a {
+    text-align: center;
+    justify-content: center;
+    text-decoration-line: none;
+    color:black;
+}
+a:hover{
+    color:rgb(114, 114, 221);
+    transition: 0.4s ease;
+    text-decoration: double;
+}
+
+.contenidor{
+    display:flex;
+    justify-content: flex-end;
+    text-align:center;
+    padding:10px;
+    background-color:white;
+}
+.ref {
+    justify-content: center;
+    gap:50px;
+    color:rgb(0, 0, 0);
+}
