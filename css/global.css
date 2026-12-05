@@ -1,7 +1,6 @@
 body {
     display: flex;
   flex-direction: column;
-  color: rgb(31, 31, 94);
   background-color: rgb(45, 45, 80);
   min-height: 100dvh;
   
