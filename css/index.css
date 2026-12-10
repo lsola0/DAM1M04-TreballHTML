@@ -13,7 +13,6 @@
     background-repeat: no-repeat;
 }
 
-/* --- CONTROLS DE L'ANIMACIÓ DEL HERO (SENSE JAVASCRIPT) --- */
 .controls-hero {
     position: absolute;
     top: 24px;
@@ -39,7 +38,6 @@
     border-color: rgba(221, 237, 120, 0.9);
 }
 
-/* Fotogrames de l'animació del Hero (0% i 100% com als apunts) */
 @keyframes flotarHero {
     0% {
         transform: translateY(0px);
@@ -49,7 +47,6 @@
     }
 }
 
-/* L'animació comença pausada i s'activa amb :target */
 .eslogan {
     position: absolute;
     bottom: 35px;
@@ -291,7 +288,6 @@
     animation-range: entry 0% cover 40%;
 }
 
-/* Fallback per si el navegador no suporta animation-timeline */
 @supports not (animation-timeline: view()) {
     .albumimg,
     .targeta-novetat {
