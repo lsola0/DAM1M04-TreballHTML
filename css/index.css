@@ -176,9 +176,26 @@
 }
 
 .vinilo {
-    display:flex;
-    justify-content: center;
-    animation: girarVinilo 3s linear infinite;
+   animation: girarVinilo 3s linear infinite;
+   animation-play-state: running;
+}
+.boto-vinil {
+    padding: 6px 10px;
+    background-color: rgb(235, 235, 245);
+    color: rgb(33, 35, 79);
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.85em;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.boto-vinil:hover {
+    background-color: rgb(128, 109, 194);
+    color: white;
+}
+
+.album-accions:target .vinilo {
+    animation-play-state: paused;
 }
 
 .novetats {
