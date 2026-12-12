@@ -4,26 +4,188 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/css/global.css">
+        <link rel="stylesheet" href="/css/musica.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Limelight&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
         <title>Mecano</title>
     </head>
     <body>
-        <div class="cabecera">
-            <div class="nav">
-                <img src="imatges/logo.png" height="67" >
-                <input type="checkbox" id="tab1" class="check_nav">
-                <label for="tab1" class="menu_nav">Menu de navegacion</label>
-            </div>
 
-            <ul class="nav_interna">
-                <li><a href="index.html">Index</a></li>
-                <li><a href="musica.html">Musica</a></li>
-                <li><a href="historia.html">Historia</a></li>
-                <li><a href="concerts.html">Concerts</a></li>
-                <li><a class="pagina_activa" href="contacte.html">contacte</a></li>
-            </ul>              
+            <div class="cabecera">
+                <div class="nav">
+                    <img src="imatges/logo.png" height="67" alt="Logo Mecano">
+                    <input type="checkbox" id="tab1" class="check_nav">
+                    <label for="tab1" class="menu_nav">Menu de navegacion</label>
+                </div>
+
+                <ul class="nav_interna">
+                    <li><a href="index.html">Index</a></li>
+                    <li><a class="pagina_activa" href="musica.html">Musica</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="concerts.html">Concerts</a></li>
+                    <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+            </div>
+            <div class="contingut-musica">
+            <h1>DISCOGRAFIA (1982 - 1991)</h1>
+            <p class="subtitol">Passa el ratolí per sobre de cada portada per descobrir la història del disc.</p>
+
+            <div class="pestanyes-contenidor">
+                <input type="radio" name="discografia" id="tab-albums" class="radio-ocult" checked>
+                <input type="radio" name="discografia" id="tab-senzills" class="radio-ocult">
+
+                <div class="botons-pestanyes">
+                    <label for="tab-albums" class="pestanya-boto boto-albums">Àlbums d'estudi (6)</label>
+                    <label for="tab-senzills" class="pestanya-boto boto-senzills">Senzills destacats (4)</label>
+                </div>
+
+                <div class="graella-discos seccio-albums">
+                    <div class="targeta-disc">
+                        <div class="portada-caixa">
+                            <img src="/imatges/mecano_al.png" alt="Portada Mecano 1982">
+                            <div class="info-hover">
+                                <p>Àlbum debut que va revolucionar el pop espanyol amb temes com <em>Hoy no me puedo levantar</em> i <em>Me colé en una fiesta</em>.</p>
+                            </div>
+                        </div>
+                        <div class="peu-disc">
+                            <span class="any">1982</span>
+                            <h3>Mecano</h3>
+                        </div>
+                    </div>
+
+                    <div class="targeta-disc">
+                        <div class="portada-caixa">
+                            <img src="/imatges/dond_al.png" alt="Portada ¿Dónde está el país de las hadas?">
+                            <div class="info-hover">
+                                <p>Segon disc d'estudi amb un so més experimental i sintetitzadors marcats, incloent <em>Barco a Venus</em>.</p>
+                            </div>
+                        </div>
+                        <div class="peu-disc">
+                            <span class="any">1983</span>
+                            <h3>¿Dónde está el país de las hadas?</h3>
+                        </div>
+                    </div>
+
+                    <div class="targeta-disc">
+                        <div class="portada-caixa">
+                            <img src="/imatges/ya_vien_al.png" alt="Portada Ya viene el sol">
+                            <div class="info-hover">
+                                <p>Tercer treball amb producció de Nacho Cano, destacant clàssics com <em>Japón</em>, <em>Aire</em> i <em>Hawaii-Bombay</em>.</p>
+                            </div>
+                        </div>
+                        <div class="peu-disc">
+                            <span class="any">1984</span>
+                            <h3>Ya viene el sol</h3>
+                        </div>
+                    </div>
+
+                    <div class="targeta-disc">
+                        <div class="portada-caixa">
+                            <img src="/imatges/ent_sol_al.png" alt="Portada Entre el cielo y el suelo">
+                            <div class="info-hover">
+                                <p>Consagració internacional del grup amb himnes com <em>Cruz de navajas</em>, <em>Me cuesta tanto olvidarte</em> i <em>Hijo de la Luna</em>.</p>
+                            </div>
+                        </div>
+                        <div class="peu-disc">
+                            <span class="any">1986</span>
+                            <h3>Entre el cielo y el suelo</h3>
+                        </div>
+                    </div>
+
+                    <div class="targeta-disc">
+                        <div class="portada-caixa">
+                            <img src="/imatges/descdom.png" alt="Portada Descanso dominical">
+                            <div class="info-hover">
+                                <p>El disc més venut de la seva carrera, amb èxits com <em>La fuerza del destino</em>, <em>Mujer contra mujer</em> i <em>No hay marcha en Nueva York</em>.</p>
+                            </div>
+                        </div>
+                        <div class="peu-disc">
+                            <span class="any">1988</span>
+                            <h3>Descanso dominical</h3>
+                        </div>
+                    </div>
+
+                    <div class="targeta-disc">
+                        <div class="portada-caixa">
+                            <img src="/imatges/album1.png" alt="Portada Aidalai">
+                            <div class="info-hover">
+                                <p>Sisè i últim àlbum d'estudi amb cançons emblemàtiques com <em>El 7 de septiembre</em>, <em>Dalai Lama</em> i <em>Una rosa es una rosa</em>.</p>
+                            </div>
+                        </div>
+                        <div class="peu-disc">
+                            <span class="any">1991</span>
+                            <h3>Aidalai</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="seccio-senzills">
+                    <div class="caixa-audio">
+                        <div class="audio-info">
+                            <span class="any">ESCOLTA EL CLÀSSIC · 1986</span>
+                            <h3>Hijo de la Luna - Mecano</h3>
+                        </div>
+                        <audio controls>
+                            <source src="/Hijo De La Luna - Mecano _ Letra.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                    <div class="graella-discos">
+                        <div class="targeta-disc">
+                            <div class="portada-caixa">
+                                <img src="/imatges/mecano_al.png" alt="Hoy no me puedo levantar">
+                                <div class="info-hover">
+                                    <p>El primer senzill oficial de la banda que va marcar l'inici de la Movida i es va convertir en un himne generacional.</p>
+                                </div>
+                            </div>
+                            <div class="peu-disc">
+                                <span class="any">1981</span>
+                                <h3>Hoy no me puedo levantar</h3>
+                            </div>
+                        </div>
+
+                        <div class="targeta-disc">
+                            <div class="portada-caixa">
+                                <img src="/imatges/dond_al.png" alt="Barco a Venus">
+                                <div class="info-hover">
+                                    <p>Un dels temes més ballables i reconeixibles dels seus primers anys, amb ritme electrònic inconfusible.</p>
+                                </div>
+                            </div>
+                            <div class="peu-disc">
+                                <span class="any">1983</span>
+                                <h3>Barco a Venus</h3>
+                            </div>
+                        </div>
+
+                        <div class="targeta-disc">
+                            <div class="portada-caixa">
+                                <img src="/imatges/ent_sol_al.png" alt="Hijo de la Luna">
+                                <div class="info-hover">
+                                    <p>Composta per José María Cano, aquesta balada simfònica es va convertir en una de les cançons més versionades del món.</p>
+                                </div>
+                            </div>
+                            <div class="peu-disc">
+                                <span class="any">1986</span>
+                                <h3>Hijo de la Luna</h3>
+                            </div>
+                        </div>
+
+                        <div class="targeta-disc">
+                            <div class="portada-caixa">
+                                <img src="/imatges/album1.png" alt="El 7 de septiembre">
+                                <div class="info-hover">
+                                    <p>Primer senzill d'Aidalai que va assolir el número 1 immediatament i segueix sent un clàssic imprescindible.</p>
+                                </div>
+                            </div>
+                            <div class="peu-disc">
+                                <span class="any">1991</span>
+                                <h3>El 7 de septiembre</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              </div>          
         </div>
        <footer>  
             <nav>
