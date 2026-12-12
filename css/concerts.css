@@ -1,0 +1,227 @@
+.contingut-concerts {
+    background-color: rgb(33, 35, 79);
+    color: white;
+    padding: 60px 40px 140px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.contingut-concerts h1 {
+    font-size: 2em;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.subtitol {
+    width: auto;
+    padding: 0;
+    text-align: center;
+    color: rgb(225, 225, 245);
+    font-size: 0.95em;
+    margin: 0 auto 35px;
+}
+
+.concerts-contenidor {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.filtre-boto input {
+    display: none;
+}
+
+.botons-filtres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 45px;
+}
+
+.filtre-boto {
+    padding: 12px 24px;
+    background-color: rgba(82, 82, 136, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    font-size: 0.92em;
+    transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, transform 0.3s ease;
+}
+
+.filtre-boto:hover {
+    background-color: rgb(128, 109, 194);
+    border-color: rgba(221, 237, 120, 0.8);
+    transform: translateY(-2px);
+}
+
+.filtre-boto:has(:checked) {
+    background-color: rgb(128, 109, 194);
+    border-color: rgba(221, 237, 120, 0.95);
+    color: rgba(221, 237, 120, 0.95);
+    transform: scale(1.05);
+}
+
+
+.concerts-contenidor:has(#filtre-proxims:checked) .esgotat {
+    display: none;
+}
+
+.concerts-contenidor:has(#filtre-proxims:checked) .proxim {
+    animation: aparicioSuau 0.45s ease;
+}
+
+.concerts-contenidor:has(#filtre-esgotats:checked) .proxim {
+    display: none;
+}
+
+.concerts-contenidor:has(#filtre-esgotats:checked) .esgotat {
+    animation: aparicioSuau 0.45s ease;
+}
+
+.concerts-contenidor:has(#filtre-tots:checked) .targeta-concert {
+    animation: aparicioSuau 0.45s ease;
+}
+
+@keyframes aparicioSuau {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.graella-concerts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.targeta-concert {
+    background-color: rgba(82, 82, 136, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 24px;
+    width: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.targeta-concert:hover {
+    transform: translateY(-6px);
+    border-color: rgba(221, 237, 120, 0.9);
+}
+
+.capcalera-concert {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.data {
+    background-color: rgb(128, 109, 194);
+    color: white;
+    font-size: 0.75em;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.estat {
+    font-size: 0.72em;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.disponible {
+    background-color: rgba(72, 214, 140, 0.2);
+    color: rgb(72, 214, 140);
+    border: 1px solid rgb(72, 214, 140);
+}
+
+.targeta-concert h3 {
+    font-size: 1.25em;
+    color: rgba(221, 237, 120, 0.95);
+    margin: 4px 0 0 0;
+}
+
+.recinte {
+    width: auto;
+    padding: 0;
+    text-align: left;
+    color: white;
+    font-size: 0.95em;
+    margin: 0;
+}
+
+.detalls {
+    width: auto;
+    padding: 0;
+    text-align: left;
+    color: rgb(210, 210, 235);
+    font-size: 0.85em;
+    line-height: 1.5;
+    margin: 0 0 8px 0;
+}
+
+.boto-entrades {
+    margin-top: auto;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 18px;
+    background-color: rgb(128, 109, 194);
+    color: white;
+    border: 1px solid rgba(221, 237, 120, 0.8);
+    border-radius: 10px;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.boto-entrades:hover {
+    background-color: rgba(221, 237, 120, 0.95);
+    color: rgb(33, 35, 79);
+}
+
+.targeta-concert.esgotat {
+    background-color: rgba(45, 35, 65, 0.55);
+    border: 1px solid rgba(255, 95, 109, 0.65);
+    opacity: 0.82;
+}
+
+.targeta-concert.esgotat:hover {
+    border-color: rgb(255, 95, 109);
+}
+
+.targeta-concert.esgotat h3 {
+    color: rgb(220, 200, 210);
+    text-decoration: line-through;
+}
+
+.badge-esgotat {
+    background-color: rgba(255, 95, 109, 0.2);
+    color: rgb(255, 95, 109);
+    border: 1px solid rgb(255, 95, 109);
+}
+
+.boto-desactivat {
+    background-color: rgba(255, 95, 109, 0.2);
+    color: rgb(255, 145, 155);
+    border-color: rgba(255, 95, 109, 0.5);
+    cursor: not-allowed;
+}
+
+.boto-desactivat:hover {
+    background-color: rgba(255, 95, 109, 0.2);
+    color: rgb(255, 145, 155);
+}

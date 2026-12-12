@@ -131,6 +131,7 @@
     line-height: 1.6;
     color: rgb(70, 72, 110);
     max-width: 4800px;
+    min-width:500px;
     margin: 0;
 }
 
@@ -240,8 +241,9 @@
 }
 
 .targeta-novetat:hover {
-    transform: translateY(-6px);
+    transform: translateY(-8px);
     border-color: rgba(221, 237, 120, 0.7);
+    box-shadow: 4px 4px 8px rgb(33, 15, 40);
 }
 
 .etiqueta {

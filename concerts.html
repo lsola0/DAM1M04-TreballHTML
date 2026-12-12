@@ -4,6 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/css/global.css">
+        <link rel="stylesheet" href="/css/concerts.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Limelight&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
@@ -22,10 +23,98 @@
                 <li><a href="musica.html">Musica</a></li>
                 <li><a href="historia.html">Historia</a></li>
                 <li><a class="pagina_activa" href="concerts.html">Concerts</a></li>
-                <li><a href="contacte.html">contacte</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
             </ul>              
         </div>
-        </header>
+        <div class="contingut-concerts">
+            <h1>GIRA HOMENATGE I CONCERTS</h1>
+            <p class="subtitol">Consulta les dates confirmades, els recintes i la disponibilitat d'entrades.</p>
+
+            <div class="concerts-contenidor">
+                <div class="botons-filtres">
+                    <label class="filtre-boto">
+                        <input type="radio" name="filtre-gira" id="filtre-tots" checked>
+                        Tots els concerts (6)
+                    </label>
+                    <label class="filtre-boto">
+                        <input type="radio" name="filtre-gira" id="filtre-proxims">
+                        Pròxims concerts (4)
+                    </label>
+                    <label class="filtre-boto">
+                        <input type="radio" name="filtre-gira" id="filtre-esgotats">
+                        Esgotats (2)
+                    </label>
+                </div>
+
+                <div class="graella-concerts">
+                    <div class="targeta-concert proxim">
+                        <div class="capcalera-concert">
+                            <span class="data">15 MAIG 2027</span>
+                            <span class="estat disponible">DISPONIBLE</span>
+                        </div>
+                        <h3>BARCELONA</h3>
+                        <p class="recinte">Palau Sant Jordi</p>
+                        <p class="detalls">Obertura de portes: 19:30 h · Concert especial 40è aniversari.</p>
+                        <a href="contacte.html" class="boto-entrades">Comprar entrades</a>
+                    </div>
+
+                    <div class="targeta-concert esgotat">
+                        <div class="capcalera-concert">
+                            <span class="data">22 MAIG 2027</span>
+                            <span class="estat badge-esgotat">ENTRADES ESGOTADES</span>
+                        </div>
+                        <h3>MADRID</h3>
+                        <p class="recinte">Movistar Arena (WiZink Center)</p>
+                        <p class="detalls">Primera nit a Madrid · Aforament complet en 2 hores.</p>
+                        <span class="boto-entrades boto-desactivat">Esgotat</span>
+                    </div>
+
+                    <div class="targeta-concert proxim">
+                        <div class="capcalera-concert">
+                            <span class="data">29 MAIG 2027</span>
+                            <span class="estat disponible">ÚLTIMES ENTRADES</span>
+                        </div>
+                        <h3>VALÈNCIA</h3>
+                        <p class="recinte">Roig Arena</p>
+                        <p class="detalls">Obertura de portes: 20:00 h · Repertori d'èxits dels 80 i 90.</p>
+                        <a href="contacte.html" class="boto-entrades">Consultar entrades</a>
+                    </div>
+
+                    <div class="targeta-concert proxim">
+                        <div class="capcalera-concert">
+                            <span class="data">05 JUNY 2027</span>
+                            <span class="estat disponible">DISPONIBLE</span>
+                        </div>
+                        <h3>SEVILLA</h3>
+                        <p class="recinte">Estadi de La Cartuja</p>
+                        <p class="detalls">Obertura de portes: 20:30 h · Espectacle simfònic a l'aire lliure.</p>
+                        <a href="contacte.html" class="boto-entrades">Comprar entrades</a>
+                    </div>
+
+                    <div class="targeta-concert esgotat">
+                        <div class="capcalera-concert">
+                            <span class="data">12 JUNY 2027</span>
+                            <span class="estat badge-esgotat">ENTRADES ESGOTADES</span>
+                        </div>
+                        <h3>BILBAO</h3>
+                        <p class="recinte">Bizkaia Arena (BEC!)</p>
+                        <p class="detalls">Totes les localitats de pista i grada exhaurides.</p>
+                        <span class="boto-entrades boto-desactivat">Esgotat</span>
+                    </div>
+
+                    <div class="targeta-concert proxim">
+                        <div class="capcalera-concert">
+                            <span class="data">19 JUNY 2027</span>
+                            <span class="estat disponible">DISPONIBLE</span>
+                        </div>
+                        <h3>CIUTAT DE MÈXIC</h3>
+                        <p class="recinte">Auditorio Nacional</p>
+                        <p class="detalls">Obertura de portes: 19:00 h · Clausura internacional de la gira.</p>
+                        <a href="contacte.html" class="boto-entrades">Comprar entrades</a>
+                    </div>
+                </div>
+            </div>
+        </div>
        <footer>  
             <nav>
                 <a href="https://www.instagram.com/mecuestatantolvidarte/">
@@ -42,7 +131,6 @@
                 </a>
             </nav>
             <p>© MECANO</p> 
-            
             <p>Tots els drets reservats</p>
         </footer>
    </body>
