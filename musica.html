@@ -12,32 +12,36 @@
     </head>
     <body>
 
-            <div class="cabecera">
-                <div class="nav">
-                    <img src="imatges/logo.png" height="67" alt="Logo Mecano">
-                    <input type="checkbox" id="tab1" class="check_nav">
-                    <label for="tab1" class="menu_nav">Menu de navegacion</label>
-                </div>
-
-                <ul class="nav_interna">
-                    <li><a href="index.html">Index</a></li>
-                    <li><a class="pagina_activa" href="musica.html">Musica</a></li>
-                    <li><a href="historia.html">Historia</a></li>
-                    <li><a href="concerts.html">Concerts</a></li>
-                    <li><a href="contacte.html">Contacte</a></li>
-                </ul>
+        <div class="cabecera">
+            <div class="nav">
+                <img src="imatges/logo.png" height="67" alt="Logo Mecano">
+                <input type="checkbox" id="tab1" class="check_nav">
+                <label for="tab1" class="menu_nav">Menu de navegacion</label>
             </div>
-            <div class="contingut-musica">
+
+            <ul class="nav_interna">
+                <li><a href="index.html">Index</a></li>
+                <li><a class="pagina_activa" href="musica.html">Musica</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="concerts.html">Concerts</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+            </ul>
+        </div>
+
+        <div class="contingut-musica">
             <h1>DISCOGRAFIA (1982 - 1991)</h1>
             <p class="subtitol">Passa el ratolí per sobre de cada portada per descobrir la història del disc.</p>
 
             <div class="pestanyes-contenidor">
-                <input type="radio" name="discografia" id="tab-albums" class="radio-ocult" checked>
-                <input type="radio" name="discografia" id="tab-senzills" class="radio-ocult">
-
                 <div class="botons-pestanyes">
-                    <label for="tab-albums" class="pestanya-boto boto-albums">Àlbums d'estudi (6)</label>
-                    <label for="tab-senzills" class="pestanya-boto boto-senzills">Senzills destacats (4)</label>
+                    <label class="pestanya-boto">
+                        <input type="radio" name="discografia" id="tab-albums" checked>
+                        Àlbums d'estudi (6)
+                    </label>
+                    <label class="pestanya-boto">
+                        <input type="radio" name="discografia" id="tab-senzills">
+                        Senzills destacats (4)
+                    </label>
                 </div>
 
                 <div class="graella-discos seccio-albums">
@@ -128,6 +132,7 @@
                         </div>
                         <audio controls>
                             <source src="/Hijo De La Luna - Mecano _ Letra.mp3" type="audio/mpeg">
+                            El teu navegador no suporta l'element audio.
                         </audio>
                     </div>
 
@@ -185,9 +190,10 @@
                         </div>
                     </div>
                 </div>
-              </div>          
+            </div>          
         </div>
-       <footer>  
+
+        <footer>  
             <nav>
                 <a href="https://www.instagram.com/mecuestatantolvidarte/">
                     <img class="img" src="/imatges/insta.svg" width="50">
@@ -203,8 +209,7 @@
                 </a>
             </nav>
             <p>© MECANO</p> 
-            
             <p>Tots els drets reservats</p>
         </footer>
    </body>
-</html> 
+</html>
