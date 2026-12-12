@@ -131,6 +131,7 @@
     line-height: 1.6;
     color: rgb(70, 72, 110);
     max-width: 4800px;
+    min-width:500px;
     margin: 0;
 }
 
