@@ -241,8 +241,9 @@
 }
 
 .targeta-novetat:hover {
-    transform: translateY(-6px);
+    transform: translateY(-8px);
     border-color: rgba(221, 237, 120, 0.7);
+    box-shadow: 4px 4px 8px rgb(33, 15, 40);
 }
 
 .etiqueta {
