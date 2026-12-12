@@ -1,33 +1,138 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ca">
    <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/css/global.css">
+        <link rel="stylesheet" href="/css/contacte.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Limelight&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
-        <title>Mecano</title>
+        <title>Mecano - Contacte</title>
     </head>
     <body>
-        <header>
-          <div class="cabecera">
-              <div class="nav">
-                  <img src="imatges/logo.png" height="67" >
-                  <input type="checkbox" id="tab1" class="check_nav">
-                  <label for="tab1" class="menu_nav">Menu de navegacion</label>
-              </div>
+        <div class="cabecera">
+            <div class="nav">
+                <img src="imatges/logo.png" height="67" alt="Logo Mecano">
+                <input type="checkbox" id="tab1" class="check_nav">
+                <label for="tab1" class="menu_nav">Menu de navegacion</label>
+            </div>
 
-              <ul class="nav_interna">
-                  <li><a href="index.html">Index</a></li>
-                  <li><a href="musica.html">Musica</a></li>
-                  <li><a href="historia.html">Historia</a></li>
-                  <li><a href="concerts.html">Concerts</a></li>
-                  <li><a class="pagina_activa" href="contacte.html">contacte</a></li>
-              </ul>              
-          </div>
-        </header>
-       <footer>  
+            <ul class="nav_interna">
+                <li><a href="index.html">Index</a></li>
+                <li><a href="musica.html">Musica</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="concerts.html">Concerts</a></li>
+                <li><a class="pagina_activa" href="contacte.html">Contacte</a></li>
+            </ul>
+        </div>
+
+        <div class="contingut-contacte">
+            <h1>CONTACTE</h1>
+            <p class="subtitol">Tens algun dubte o proposta sobre Mecano? Contacta amb nosaltres.</p>
+
+            <div class="contenidor-dos-blocs">
+                <!-- BLOC ESQUERRE: ADREÇA, TEL:, MAILTO: I GOOGLE MAPS -->
+                <div class="info-contacte">
+                    <h2>INFORMACIÓ DE CONTACTE</h2>
+
+                    <div class="dada-item">
+                        <span class="etiqueta">ADREÇA</span>
+                        <p>Carrer de la Palma, 42, 28004 Madrid</p>
+                    </div>
+
+                    <div class="dada-item">
+                        <span class="etiqueta">TELÈFON</span>
+                        <a href="tel:+34915550191" class="enllac-contacte">+34 915 55 01 91</a>
+                    </div>
+
+                    <div class="dada-item">
+                        <span class="etiqueta">CORREU ELECTRÒNIC</span>
+                        <a href="mailto:info@mecanofanclub.es?subject=Consulta%20Mecano" class="enllac-contacte">info@mecanofanclub.es</a>
+                    </div>
+
+                    <div class="mapa-contenidor">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.345724098229!2d-3.707784923462519!3d40.42581805510099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42286332f7f375%3A0x600a71c5a44f7c10!2sCalle%20de%20la%20Palma%2C%2042%2C%20Centro%2C%2028004%20Madrid!5e0!3m2!1sca!2ses!4v1710000000000!5m2!1sca!2ses" 
+                            width="100%" 
+                            height="240" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="formulari-caixa">
+                    <h2>ENVIA'NS UN MISSATGE</h2>
+
+                    <form action="#" method="post" class="formulari-mecano">
+                        <div class="camp-grup">
+                            <label for="nom">Nom:</label>
+                            <input 
+                                type="text" 
+                                id="nom" 
+                                name="nom" 
+                                placeholder="Nom complet" 
+                                pattern="[A-Za-zÀ-ÿ\s]{3,20}" 
+                                title="Nom entre 3 i 20 caràcters, només lletres" 
+                                required>
+                        </div>
+
+                        <div class="camp-grup">
+                            <label for="telefon">Telèfon:</label>
+                            <input 
+                                type="tel" 
+                                id="telefon" 
+                                name="telefon" 
+                                placeholder="640908070" 
+                                pattern="[0-9]{9}" 
+                                title="Introdueix 9 números sense espais" 
+                                required>
+                        </div>
+
+                        <div class="camp-grup">
+                            <label for="correu">Correu electrònic:</label>
+                            <input 
+                                type="email" 
+                                id="correu" 
+                                name="correu" 
+                                placeholder="exemple@correu.com" 
+                                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                title="Introdueix un correu electrònic vàlid"
+                                required>
+                        </div>
+
+                        <div class="camp-grup">
+                            <label for="motiu">Motiu de contacte:</label>
+                            <select id="motiu" name="motiu" required>
+                                <option value="" disabled selected>-- Selecciona un motiu --</option>
+                                <option value="discografia">Informació sobre discografia</option>
+                                <option value="concerts">Concerts i espectacles</option>
+                                <option value="premsa">Premsa i col·laboracions</option>
+                                <option value="altres">Altres consultes</option>
+                            </select>
+                        </div>
+
+                        <div class="camp-grup">
+                            <label for="missatge">Missatge:</label>
+                            <textarea 
+                                id="missatge" 
+                                name="missatge" 
+                                rows="4" 
+                                cols="40" 
+                                placeholder="Escriu el teu comentari aquí..." 
+                                maxlength="500" 
+                                required></textarea>
+                        </div>
+
+                        <input type="submit" value="Enviar" class="boto-enviar">
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer>  
             <nav>
                 <a href="https://www.instagram.com/mecuestatantolvidarte/">
                     <img class="img" src="/imatges/insta.svg" width="50">
@@ -43,8 +148,7 @@
                 </a>
             </nav>
             <p>© MECANO</p> 
-            
             <p>Tots els drets reservats</p>
         </footer>
    </body>
-</html> 
+</html>
