@@ -62,7 +62,6 @@
     width: 260px;
     color: white;
     box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
-    will-change: transform;
     animation: flotarHero 1.5s ease-in-out infinite alternate;
     animation-play-state: paused;
 }
